@@ -1,0 +1,23 @@
+# Python and OS
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Environments
+.venv/
+.env/
+venv/
+
+# Tools & caches
+.pytest_cache/
+.ipynb_checkpoints/
+.streamlit/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# VS Code
+# keep tasks.json committed
+!.vscode/

@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "backend: flask",
+      "type": "shell",
+      "command": "\"${workspaceFolder}/.venv/Scripts/python.exe\" cloud_backend/app.py",
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": false },
+      "problemMatcher": []
+    },
+    {
+      "label": "frontend: streamlit",
+      "type": "shell",
+      "command": "\"${workspaceFolder}/.venv/Scripts/python.exe\" -m streamlit run dashboard/app.py",
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": false },
+      "problemMatcher": []
+    },
+    {
+      "label": "edge: simulator",
+      "type": "shell",
+      "command": "\"${workspaceFolder}/.venv/Scripts/python.exe\" edge_device/simulated_edge_device.py",
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": false },
+      "problemMatcher": []
+    },
+    {
+      "label": "run: all",
+      "dependsOrder": "parallel",
+      "dependsOn": [
+        "backend: flask",
+        "frontend: streamlit",
+        "edge: simulator"
+      ]
+    }
+  ]
+}

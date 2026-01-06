@@ -1,0 +1,1733 @@
+2025-10-16 18:47:27,116 - INFO - Starting CSV mode with dataset: ai_module/smoke_edited.csv
+2025-10-16 18:47:27,139 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:28,155 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:30,176 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:34,177 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:47:34,177 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:47:34,697 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:35,721 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:37,725 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:41,725 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:47:41,726 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:47:42,239 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:43,256 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:45,277 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:49,278 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:47:49,279 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:47:49,805 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:50,809 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:52,825 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:56,825 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:47:56,826 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:47:57,350 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:47:58,373 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:00,394 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:04,394 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:48:04,395 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:48:04,922 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:05,926 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:07,948 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:11,948 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:48:11,948 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:48:12,454 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:13,457 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:15,476 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:19,476 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:48:19,476 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:48:19,995 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:21,020 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:23,041 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:27,041 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:48:27,042 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:48:27,568 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:28,592 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:30,619 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:34,620 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:48:34,620 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:48:35,145 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:36,174 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:38,195 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:42,195 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:48:42,196 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:48:42,720 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:43,749 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:45,757 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:49,758 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:48:49,758 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:48:50,267 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:51,291 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:53,317 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:57,318 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:48:57,318 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:48:57,827 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:48:58,852 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:04,937 - ERROR - [ATTEMPT 3] Network error: HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/sensor (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000166A74B8F30>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-16 18:49:08,937 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:49:08,938 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:49:09,444 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:10,469 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:12,494 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:16,495 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:49:16,495 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:49:17,001 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:18,022 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:20,041 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:24,041 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:49:24,042 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:49:24,569 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:29,684 - ERROR - [ATTEMPT 2] Network error: HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/sensor (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000166A74B97B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-16 18:49:31,711 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:35,712 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:49:35,712 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:49:36,219 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:37,228 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:39,234 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:43,234 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:49:43,235 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:49:47,849 - ERROR - [ATTEMPT 1] Network error: HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/sensor (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000166A74B9040>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-16 18:49:48,855 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:50,874 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:54,875 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:49:54,875 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:49:55,395 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:56,401 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:49:58,406 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:02,407 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:50:02,408 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:50:02,917 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:03,933 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:05,952 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:09,952 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:50:09,953 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:50:10,458 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:11,464 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:13,492 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:17,493 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:50:17,493 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:50:22,099 - ERROR - [ATTEMPT 1] Network error: HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/sensor (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000166A74B97B0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-16 18:50:24,128 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:26,134 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:30,134 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:50:30,135 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:50:30,663 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:31,687 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:33,710 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:37,711 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:50:37,711 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:50:38,219 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:39,257 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:41,280 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:45,281 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:50:45,281 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:50:45,787 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:46,797 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:48,802 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:52,803 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:50:52,804 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:50:53,310 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:54,316 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:50:56,335 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:00,336 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:51:00,336 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:51:00,840 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:01,845 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:03,850 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:07,851 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:51:07,851 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:51:08,357 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:09,363 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:11,368 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:15,368 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:51:15,369 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:51:15,874 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:16,880 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:18,911 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:22,911 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:51:22,912 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:51:23,417 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:24,446 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:26,463 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:30,463 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:51:30,463 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:51:30,989 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:32,013 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:34,043 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:38,043 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:51:38,044 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:51:38,549 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:39,623 - ERROR - [ATTEMPT 2] Network error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-10-16 18:51:45,695 - ERROR - [ATTEMPT 3] Network error: HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/sensor (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000166A74B9BF0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-16 18:51:49,696 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:51:49,696 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:51:54,264 - ERROR - [ATTEMPT 1] Network error: HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/sensor (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000166A74B9590>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-16 18:51:56,280 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:51:58,302 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:02,302 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:52:02,302 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:52:02,808 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:03,837 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:05,845 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:09,845 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:52:09,846 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:52:10,351 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:11,367 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:13,373 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:17,374 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:52:17,374 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:52:17,879 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:22,953 - ERROR - [ATTEMPT 2] Network error: HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/sensor (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000166A74B9480>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-16 18:52:24,975 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:28,976 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:52:28,976 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:52:29,481 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:30,509 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:32,515 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:36,515 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:52:36,516 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:52:37,036 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:38,063 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:40,090 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:44,091 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:52:44,091 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:52:44,596 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:45,625 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:47,634 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:51,635 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:52:51,636 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:52:52,142 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:53,161 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:55,183 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:52:59,183 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:52:59,184 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:52:59,711 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:00,738 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:02,760 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:06,760 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:53:06,761 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:53:07,284 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:08,291 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:10,296 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:14,296 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:53:14,297 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:53:14,802 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:15,809 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:17,838 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:21,839 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:53:21,839 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:53:22,344 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:23,350 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:25,361 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:29,362 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:53:29,362 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:53:29,881 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:30,905 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:32,910 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:36,911 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:53:36,911 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:53:37,441 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:38,458 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:40,483 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:44,484 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:53:44,484 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:53:44,991 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:46,010 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:48,026 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:52,027 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:53:52,027 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:53:52,543 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:53,568 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:55,591 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:53:59,591 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:53:59,592 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:54:00,097 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:01,114 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:03,138 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:07,139 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:54:07,139 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:54:07,644 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:08,672 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:10,700 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:14,701 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:54:14,701 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:54:15,208 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:16,212 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:18,238 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:22,239 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:54:22,239 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:54:22,743 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:23,747 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:25,764 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:29,765 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:54:29,765 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:54:30,294 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:31,298 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:33,321 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:37,322 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:54:37,322 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:54:37,838 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:38,862 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:40,867 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:44,868 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:54:44,868 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:54:45,395 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:46,401 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:48,407 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:52,407 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:54:52,408 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:54:52,924 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:53,929 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:55,936 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:54:59,936 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:54:59,937 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:55:00,458 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:01,488 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:03,507 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:07,508 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:55:07,508 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:55:08,014 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:09,023 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:11,043 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:15,049 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:55:15,050 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:55:15,579 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:16,607 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:18,640 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:22,640 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:55:22,641 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:55:23,162 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:24,192 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:26,223 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:30,224 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:55:30,224 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:55:30,750 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:31,771 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:33,800 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:37,800 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:55:37,801 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:55:38,325 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:39,341 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:41,363 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:45,364 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:55:45,364 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:55:45,881 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:46,908 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:48,927 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:52,928 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:55:52,928 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:55:53,444 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:54,451 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:55:56,474 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:00,475 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:56:00,475 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:56:00,995 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:02,002 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:04,007 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:08,007 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:56:08,008 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:56:08,536 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:09,542 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:11,565 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:15,565 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:56:15,566 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:56:16,071 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:17,077 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:19,103 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:23,103 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:56:23,104 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:56:23,622 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:24,644 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:26,662 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:30,662 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:56:30,663 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:56:31,170 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:32,175 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:34,195 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:38,196 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:56:38,197 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:56:38,724 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:39,731 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:41,760 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:45,760 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:56:45,761 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:56:46,267 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:47,298 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:49,303 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:53,304 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:56:53,304 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:56:53,810 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:54,816 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:56:56,838 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:00,838 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:57:00,839 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:57:01,360 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:02,367 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:04,383 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:08,383 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:57:08,383 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:57:08,907 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:09,938 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:11,961 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:15,961 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:57:15,962 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:57:16,468 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:17,493 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:19,501 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:23,501 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:57:23,501 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:57:24,007 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:25,022 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:27,027 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:31,028 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:57:31,029 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:57:31,535 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:32,561 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:34,567 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:38,567 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:57:38,568 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:57:39,089 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:40,118 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:42,146 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:46,146 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:57:46,147 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:57:46,651 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:47,657 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:49,663 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:53,664 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:57:53,664 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:57:54,190 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:55,216 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:57:57,222 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:01,223 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:58:01,223 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:58:01,730 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:02,755 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:04,761 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:08,762 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:58:08,763 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:58:09,267 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:10,297 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:12,303 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:16,304 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:58:16,304 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:58:16,810 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:17,831 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:19,849 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:23,849 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:58:23,850 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:58:24,355 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:25,382 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:27,388 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:31,389 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:58:31,394 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:58:31,926 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:32,956 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:34,962 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:38,963 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:58:38,964 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:58:39,487 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:40,511 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:42,517 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:46,517 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:58:46,518 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:58:47,024 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:48,044 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:50,049 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:54,050 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:58:54,050 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:58:54,578 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:55,599 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:58:57,618 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:01,618 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:59:01,619 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:59:02,135 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:03,141 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:05,163 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:09,164 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:59:09,164 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:59:09,680 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:10,711 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:12,717 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:16,717 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:59:16,718 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:59:17,248 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:18,271 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:20,277 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:24,278 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:59:24,279 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:59:24,785 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:25,791 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:27,806 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:31,806 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:59:31,807 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:59:32,322 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:33,328 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:35,334 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:39,335 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:59:39,336 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:59:39,842 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:40,860 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:42,891 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:46,894 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:59:46,894 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:59:47,402 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:48,412 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:50,417 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:54,418 - ERROR - Failed to send data after 3 attempts
+2025-10-16 18:59:54,418 - WARNING - Skipping to next data point due to send failure
+2025-10-16 18:59:54,923 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:55,955 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 18:59:57,982 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:01,983 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:00:01,983 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:00:02,509 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:03,514 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:05,520 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:09,521 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:00:09,521 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:00:10,050 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:11,057 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:13,080 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:17,081 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:00:17,081 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:00:17,605 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:18,611 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:20,634 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:24,635 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:00:24,635 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:00:25,162 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:26,166 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:28,186 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:32,186 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:00:32,188 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:00:32,699 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:33,704 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:35,733 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:39,734 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:00:39,735 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:00:40,242 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:41,259 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:43,283 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:47,284 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:00:47,284 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:00:47,790 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:48,814 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:50,841 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:54,842 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:00:54,842 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:00:55,365 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:56,394 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:00:58,422 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:02,423 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:01:02,424 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:01:02,930 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:03,936 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:05,953 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:09,953 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:01:09,954 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:01:10,459 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:11,485 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:13,513 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:17,513 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:01:17,514 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:01:18,041 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:19,064 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:21,069 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:25,069 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:01:25,070 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:01:25,588 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:26,617 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:28,623 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:32,623 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:01:32,624 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:01:33,142 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:34,173 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:36,195 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:40,195 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:01:40,196 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:01:40,720 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:41,729 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:43,734 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:47,735 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:01:47,735 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:01:48,242 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:49,265 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:51,271 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:55,272 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:01:55,272 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:01:55,778 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:56,807 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:01:58,813 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:02,814 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:02:02,814 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:02:03,320 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:04,341 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:06,348 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:10,349 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:02:10,349 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:02:10,870 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:11,896 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:13,915 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:17,915 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:02:17,916 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:02:18,423 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:19,429 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:21,456 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:25,456 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:02:25,457 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:02:30,040 - ERROR - [ATTEMPT 1] Network error: HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/sensor (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000166A74B9370>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-16 19:02:35,135 - ERROR - [ATTEMPT 2] Network error: HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/sensor (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000166A74BA030>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-16 19:02:41,235 - ERROR - [ATTEMPT 3] Network error: HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: /api/sensor (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000166A74BA250>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-10-16 19:02:45,236 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:02:45,236 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:02:45,752 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:46,781 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:48,799 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:52,800 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:02:52,800 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:02:53,305 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:54,335 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:02:56,341 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:00,341 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:03:00,342 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:03:00,859 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:01,878 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:03,884 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:07,884 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:03:07,885 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:03:08,402 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:09,420 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:11,425 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:15,426 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:03:15,427 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:03:15,946 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:16,952 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:18,958 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:22,958 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:03:22,958 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:03:23,480 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:24,508 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:26,525 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:30,526 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:03:30,526 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:03:31,055 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:32,084 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:34,104 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:38,133 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:03:38,134 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:03:38,652 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:39,679 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:41,687 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:45,688 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:03:45,688 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:03:46,211 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:47,218 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:49,241 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:53,241 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:03:53,242 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:03:53,758 - WARNING - [ATTEMPT 1] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:54,785 - WARNING - [ATTEMPT 2] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:03:56,807 - WARNING - [ATTEMPT 3] Failed with status: 400, {
+  "error": "Invalid data"
+}
+
+2025-10-16 19:04:00,807 - ERROR - Failed to send data after 3 attempts
+2025-10-16 19:04:00,808 - WARNING - Skipping to next data point due to send failure
+2025-10-16 19:04:01,309 - INFO - run_csv completed or interrupted
